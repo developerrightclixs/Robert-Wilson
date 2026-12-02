@@ -19,6 +19,17 @@
     window.addEventListener('load', function () { AOS.refresh(); });
   }
 
+  /* ---------- Hero background slider ---------- */
+  var heroSlides = document.querySelectorAll('.mp-hero__slide');
+  if (heroSlides.length > 1 && !reduceMotion) {
+    var heroIndex = 0;
+    setInterval(function () {
+      heroSlides[heroIndex].classList.remove('is-active');
+      heroIndex = (heroIndex + 1) % heroSlides.length;
+      heroSlides[heroIndex].classList.add('is-active');
+    }, 5000);
+  }
+
   /* ---------- Sticky header + back-to-top ---------- */
   var header = document.getElementById('mpHeader');
   var toTop = document.getElementById('mpTop');
