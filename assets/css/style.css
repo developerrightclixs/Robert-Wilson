@@ -290,8 +290,7 @@ body.mp-body {
 .mp-sponsors__img {
   display: block;
   width: 100%;
-  aspect-ratio: 1920 / 600;
-  object-fit: cover;
+  height: auto;
 }
 .mp-sponsors .carousel-indicators [data-bs-target] {
   width: 10px;
@@ -300,7 +299,6 @@ body.mp-body {
 }
 @media (max-width: 575.98px) {
   .mp-sponsors { margin-inline: 10px; }
-  .mp-sponsors__img { aspect-ratio: 16 / 9; }
 }
 
 /* ==========================================================================
